@@ -1,0 +1,327 @@
+*{
+	text-align: center;
+	margin:0;
+	font-family: "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+}
+
+.logo img{
+	height: 100px;
+	width: 120px;
+	margin-bottom: 10px;
+}
+
+.logo{
+	display: flex;
+	margin: 0;
+	background: lightgrey;
+	padding-top: 10px;
+	padding-left: 7px;
+}
+
+.logo h1{
+	background: lightgrey;
+	color: black;
+}
+
+.logo a{
+	display: flex;
+	justify-self: right;
+	margin-left: 115px;
+	margin-bottom: 8px;
+	border-radius: 5px;
+	background: #1F2331;
+	color: white;
+	padding:4px 4px;
+}
+
+article{
+	background: gray;
+	margin-left: 10px;
+	margin-right: 10px;
+	border-radius: 20px;
+}
+
+
+img{
+	width: 300px;
+	height: 300px;
+}
+.titles ,h2{
+	font-family:"Berlin sans FB";
+	font-size: 35px;
+	text-decoration: underline 2px;
+	color: white;
+}
+
+.titles ,h1{
+	font-size: 58px;
+	font-family:Algerian;
+	padding-left: 20px;
+	background: #2D2E40;
+	color: ghostwhite;
+}
+
+.menu h1{
+	font-size: 67px;
+	color: #FFFFFF;
+	background: none;
+	text-decoration: underline 4px;
+	font-family:"Copperplate Gothic Bold";
+}
+
+.menu h2{
+	display: right;
+	margin: 20px;
+}
+
+.menu p{
+	text-align: center;
+	font-size: 20px;
+	color: white;
+	background: gray;
+	margin-left: 15px;
+	margin-right: 15px;
+	border-radius: 15px;
+	margin-bottom: 20px;
+	margin-top: 17px;
+}
+
+footer p{
+	padding-top: 50px;
+	padding-bottom: 90px;
+	background: lightgrey;
+	border-top-left-radius: 15px;
+	border-top-right-radius: 15px;
+}
+.introduction p{
+	padding-inline: 30px;
+	padding-bottom: 20px;
+	font-family: "Century Gothic";
+	font-size: 20px;
+	color: white;
+}
+
+.Intro p{
+	padding: 20px;
+	color: white;
+}
+
+video{
+	width: 90%;
+	height: 55vh;
+	object-fit: cover;
+	padding-bottom: 35px;
+	margin-top: 12px;
+}
+
+
+
+.mission{
+	color: white;
+	text-align: center;
+	background: gray;
+	margin-left: 10px;
+	margin-right: 10px;
+	border-radius: 20px;
+	padding-bottom: 20px;
+	margin-top: 15px;
+	margin-bottom: 90px;
+	padding-inline: 20px;
+}
+
+.mission h3{
+	font-size: 30px;
+	font-family: 'Copperplate Gothic Bold';
+}
+
+.vision{
+	color: white;
+	background: gray;
+	margin-left: 10px;
+	margin-right: 10px;
+	border-radius: 20px;
+	padding-bottom: 20px;
+	margin-bottom: 90px;
+}
+
+.vision h3{
+	font-size: 30px;
+	font-family: 'Copperplate Gothic Bold';
+}
+
+.values{
+	color: white;
+	background: gray;
+	margin-left: 10px;
+	margin-right: 10px;
+	border-radius: 20px;
+	padding-bottom: 20px;
+	margin-bottom: 90px;
+	padding-inline: 20px;
+}
+
+.values h3{
+	font-size: 30px;
+	font-family: 'Copperplate Gothic Bold';
+}
+
+.values p{
+	text-align: left;
+	padding-bottom: 10px;
+}
+
+.contact p{
+	margin-bottom: 30px;
+	margin-top: 11px;
+}
+
+.socialmedia a{
+	margin-top: 30px;
+	margin-bottom: 30px;
+	justify-self: center;
+	border: none;
+	border-radius: 10px;
+	padding: 10px 10px;
+	background: whitesmoke;
+	color: black;
+	margin-right:50px ;
+}
+
+.frm{
+	background: gray;
+	margin-left: 15px;
+	margin-right: 15px;
+	border-radius: 15px;
+	margin-bottom: 20px;
+}
+
+.frm h3{
+	padding-top: 20px;
+	padding-bottom: 10px;
+	margin-top: 50px;
+	font-size: 27px;
+	color: darkred;
+}
+
+.frm button{
+	background: cadetblue;
+	color: white;
+	padding:10px 10px;
+	font-size: 20px;
+	border: none;
+	border-radius: 10px;
+	margin-bottom: 15px;
+}
+
+input{
+	width: 65%;
+	display: flex;
+	margin: 25px;
+	margin-bottom: 10px;
+	background-color: white;
+	padding:13px 13px;
+	border: none;
+	border-radius: 10px;
+}
+
+textarea{
+	width: 60%;
+	height: 50vh;
+	border-radius: 15px;
+}
+
+.contact p{
+	font-size: 30px;
+	color: white;
+	text-decoration: underline;
+}
+.contact h2{
+	text-decoration: none;
+	font-size: 45px;
+}
+
+.burger-button{
+	display: none;
+}
+
+/*Responsiveness*/
+@media(min-width:338px) and (max-width: 950px){
+
+	.burger-button{
+		display: block;
+		margin-top: 10px;
+		margin-bottom: 10px;
+		border: none;
+		border-radius: 8px;
+		justify-self: center;
+		background: #5CB7FE;
+	}
+
+	.burger-button a{
+		column-gap: 7px;
+		text-align: center;
+		margin-left: 10px;
+		margin-right: 16px;
+		color: white;
+	}
+
+	video{
+		width: 90%;
+		height: 20vh;
+	}
+
+	.logo img{
+		margin: 5px;
+		height: 5vh;
+		width: 18%;
+		margin-bottom: 4px;
+	}
+
+	.logo h1{
+		width: 100%;
+		font-size: 20px;
+	}
+
+	.logo{
+		width: 100%;
+		padding-top: 10px;
+		padding-left: 7px;
+	}
+	.logo a{
+		display: none;
+	}
+
+	.titles ,h2{
+		font-size: 20px;
+		width: 100%;
+	}
+
+	.introduction p{
+		padding-bottom: 75px;
+		font-size: 15px;
+		width: 90%;
+	}
+
+	footer p{
+		height: 100vh;
+	}
+
+	.menu img{
+		margin-bottom: 15px;
+		width: 90%;
+	}
+
+	.socialmedia a{
+		margin-top: 20px;
+		margin-bottom: 15px;
+		display: flex;
+	}
+
+	textarea{
+		height: 18vh;
+	}
+
+	input{
+		padding:6px 6px;
+	}
+}
